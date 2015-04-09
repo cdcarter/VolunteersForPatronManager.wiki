@@ -11,7 +11,7 @@
 
 ## Volunteers for PatronManager objects
 * Campaign (Volunteer Prototype RT) - X per Venue
-  * Venue - Detail 
+  * Venue - Lookup 
   * Event Start Time - Date/Time
 * Volunteer Job (Prototype RT) - One per job type
   * Volunteer sees show? - Checkbox
