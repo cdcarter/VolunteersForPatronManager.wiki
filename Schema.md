@@ -21,6 +21,7 @@
   * Ticketable Event - Lookup
 * Volunteer Job
   * Event Volunteer Notes - Text Area
+  * Volunteer sees show? - Checkbox
 * Volunteer Shift
   * Event Instance - Lookup
 * Ticketable Event
