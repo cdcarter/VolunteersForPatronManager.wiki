@@ -16,7 +16,7 @@
 * Volunteer Job (Prototype RT) - One per job type
   * Volunteer sees show? - Checkbox
 * Volunteer Shift (Prototype RT) - One per Campaign (VP) with appropriate date offset 
-  * Start time (offset from VPRT Event Start Time) - Date/Time
+  * Start time (offset from VPRT Event Start Time) - Date/Time (not new field)
 * Campaign (Volunteer RT)
   * Ticketable Event - Lookup
 * Volunteer Job
